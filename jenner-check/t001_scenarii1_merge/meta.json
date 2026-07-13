@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scenarii1_merge",
+  "source_file": "scenarii1.sas",
+  "source_blob_sha": "ec6a87114474b56286b562c90cf15c543337184d",
+  "source_commit": "34b6850e72a4643ba0a54d3eadccc00ada54b5d6",
+  "notes": "Exam scenario: sort Patients/Measure by descending ID, merge by ID, filter age<50, sort by descending age, extract obs-6 Age and obs-3 Weight via call symputx, write answers. Original reads two datasets from an on-disk libname (A211 -> C:\\Users\\...\\exam\\A211) not in the repo; autoexec recreates A211 as a work-backed library with small mock Patients (ID,Age) and Measure (ID,Weight) datasets matching the columns the script reads. Final file statement redirected from the absolute Windows path to a relative filename. Script logic unchanged."
+}
